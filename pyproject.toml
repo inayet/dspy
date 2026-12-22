@@ -27,7 +27,7 @@ dependencies = [
     "tqdm>=4.66.1",
     "requests>=2.31.0",
     "pydantic>=2.11.0",
-    "litellm>=1.65.8",
+    "litellm>=1.101.3",
     "diskcache>=5.6.0",
     "json-repair>=0.54.2",
     "tenacity>=8.2.3",  # undeclared runtime dep of litellm, needed for exponential_backoff_retry
@@ -46,7 +46,7 @@ deno = ["deno>=2.4.5,<3.0.0"]
 langchain = ["langchain_core>=0.3.0"]
 optuna = ["optuna>=3.4.0"]
 numpy = ["numpy>=1.26.0"]
-litellm = ["litellm>=1.65.8"]
+litellm = ["litellm>=1.101.3"]
 dev = [
     "pytest>=6.2.5",
     "pytest-mock>=3.12.0",
@@ -60,7 +60,7 @@ dev = [
     "numpy>=1.26.0",
     # LiteLLM proxy imports an internal FastAPI helper removed in 0.140.7.
     "fastapi<0.140.7; sys_platform != 'win32' and python_version < '3.14'",
-    "litellm>=1.65.8; sys_platform == 'win32' or python_version == '3.14'",
+    "litellm>=1.101.3; sys_platform == 'win32' or python_version == '3.14'",
     "litellm[proxy]>=1.65.8; sys_platform != 'win32' and python_version < '3.14'",  # Remove 3.14 condition once uvloop supports
 ]
 test_extras = [
